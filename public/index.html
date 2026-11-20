@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Astrohark - Best Online Astrology Consultation Platform</title>
+  <title>Astrohark - Best Online Astro\logy Consultation Platform</title>
   <meta name="description"
     content="Talk to the best astrologers in India on Astrohark. Get personalized horoscopes, kundli matching, and life guidance from expert astrologers.">
   <meta name="keywords"
@@ -194,48 +194,78 @@
       justify-content: center;
       z-index: 1000;
       padding-bottom: 80px;
-      /* Space for fixed app-footer */
-      color: white;
+      color: var(--text-main);
     }
 
     .form-box {
       background: var(--bg-card);
       backdrop-filter: var(--glass-blur);
       -webkit-backdrop-filter: var(--glass-blur);
-      border: 1px solid #FFFFFF;
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 255, 255, 0.15);
+      border: 1px solid var(--border-medium);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
       border-radius: var(--radius-lg);
-      padding: 40px;
+      padding: 40px 32px;
       width: 90%;
-      max-width: 420px;
+      max-width: 400px;
       text-align: center;
     }
 
-    .form-box h2 {
+    .login-logo {
       font-family: var(--font-heading);
-      font-size: 1.8rem;
-      color: var(--text-main);
-      margin-bottom: 30px;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
       letter-spacing: 2px;
-      text-transform: uppercase;
+    }
+
+    .login-subtitle {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+
+    .phone-input-wrapper {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .country-code-select {
+      background: var(--bg-body);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 12px;
+      font-size: 1rem;
+      color: var(--text-main);
+      min-width: 75px;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .country-code-select:focus {
+      border-color: var(--primary);
     }
 
     .cosmic-input {
-      width: 100%;
+      flex: 1;
       padding: 14px 18px;
-      margin: 12px 0;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border-soft);
+      background: var(--bg-body);
+      border: 1px solid var(--border);
       border-radius: var(--radius-sm);
       color: var(--text-main);
       font-size: 1rem;
       transition: all 0.3s ease;
+      outline: none;
     }
 
     .cosmic-input:focus {
-      background: rgba(255, 255, 255, 0.06);
       border-color: var(--primary);
-      box-shadow: 0 0 10px rgba(255, 127, 0, 0.1);
+      box-shadow: 0 0 0 3px rgba(148, 43, 13, 0.1);
+    }
+
+    .cosmic-input::placeholder {
+      color: var(--text-dim);
     }
 
     .cosmic-input::placeholder {
@@ -245,24 +275,26 @@
     .cosmic-btn {
       width: 100%;
       padding: 14px;
-      margin-top: 20px;
-      border-radius: var(--radius-sm);
+      margin-top: 0;
+      border-radius: var(--radius-md);
       border: none;
-      background: linear-gradient(135deg, var(--primary) 0%, #D4700B 100%);
-      color: #000;
+      background: linear-gradient(135deg, var(--primary) 0%, #D46A1C 100%);
+      color: white;
       cursor: pointer;
       font-weight: 700;
-      font-size: 0.95rem;
-      letter-spacing: 1px;
-      text-transform: uppercase;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      box-shadow: 0 4px 15px rgba(255, 127, 0, 0.2);
+      box-shadow: 0 8px 20px -4px rgba(148, 43, 13, 0.3);
     }
 
     .cosmic-btn:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(255, 127, 0, 0.4);
-      filter: brightness(1.1);
+      box-shadow: 0 12px 28px -4px rgba(148, 43, 13, 0.4);
+    }
+
+    .cosmic-btn:active {
+      transform: translateY(0);
     }
 
     .cosmic-btn:active {
@@ -1532,8 +1564,9 @@
     .app-download-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.6);
-      backdrop-filter: blur(8px);
+      background: rgba(35, 23, 16, 0.75);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       z-index: 99999;
       display: flex;
       align-items: center;
@@ -1545,13 +1578,13 @@
       background: var(--bg-card);
       width: 100%;
       max-width: 420px;
-      border-radius: 24px;
+      border-radius: var(--radius-lg);
       overflow: hidden;
       position: relative;
       animation: modalSlideUp 0.5s cubic-bezier(0.19, 1, 0.22, 1);
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-      border: 1px solid var(--border);
-      color: white;
+      box-shadow: 0 25px 50px -12px rgba(148, 43, 13, 0.25), 0 0 0 1px var(--border-soft);
+      border: 1px solid var(--border-medium);
+      color: var(--text-main);
     }
 
     @keyframes modalSlideUp {
@@ -1567,87 +1600,139 @@
     }
 
     .download-card-banner {
-      background: linear-gradient(135deg, #B85A0A, #FF7F00);
-      padding: 40px 20px;
+      background: linear-gradient(135deg, var(--primary) 0%, #D46A1C 50%, var(--gold) 100%);
+      padding: 45px 25px 35px;
       text-align: center;
       color: white;
       position: relative;
+      overflow: hidden;
+    }
+
+    .download-card-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.15) 0%, transparent 50%);
+      pointer-events: none;
     }
 
     .download-card-banner i.big-icon {
-      font-size: 4rem;
-      margin-bottom: 15px;
-      filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+      font-size: 3.5rem;
+      margin-bottom: 12px;
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+      background: rgba(255, 255, 255, 0.15);
+      width: 80px;
+      height: 80px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .download-card-banner .banner-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .download-card-banner .banner-subtitle {
+      font-size: 0.85rem;
+      opacity: 0.9;
+      font-weight: 400;
     }
 
     .download-card-content {
-      padding: 30px 25px;
+      padding: 32px 28px;
       text-align: center;
+      background: var(--bg-card);
     }
 
     .download-card-content h3 {
-      font-size: 1.5rem;
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
       font-weight: 700;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       color: var(--text-main);
+      letter-spacing: 0.5px;
     }
 
     .download-card-content p {
       color: var(--text-muted);
       font-size: 0.95rem;
-      line-height: 1.5;
-      margin-bottom: 25px;
+      line-height: 1.6;
+      margin-bottom: 24px;
     }
 
     .download-action-btn {
-      background: #FF7F00;
+      background: linear-gradient(135deg, var(--primary) 0%, #D46A1C 100%);
       color: white;
       text-decoration: none;
-      padding: 16px 24px;
-      border-radius: 14px;
+      padding: 16px 28px;
+      border-radius: var(--radius-md);
       font-weight: 700;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      font-size: 1.1rem;
-      box-shadow: 0 10px 15px -3px rgba(5, 150, 105, 0.4);
-      transition: all 0.3s;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+      box-shadow: 0 8px 20px -4px rgba(148, 43, 13, 0.4);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      border: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .download-action-btn:hover {
-      background: #D4700B;
+      background: linear-gradient(135deg, var(--primary-hover) 0%, #B85A0A 100%);
       transform: translateY(-2px);
-      box-shadow: 0 12px 20px -3px rgba(5, 150, 105, 0.5);
+      box-shadow: 0 12px 28px -4px rgba(148, 43, 13, 0.5);
+    }
+
+    .download-action-btn:active {
+      transform: translateY(0);
     }
 
     .close-modal-x {
       position: absolute;
-      top: 15px;
-      right: 15px;
-      width: 32px;
-      height: 32px;
-      background: rgba(255, 255, 255, 0.2);
+      top: 12px;
+      right: 12px;
+      width: 36px;
+      height: 36px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(4px);
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       color: white;
       cursor: pointer;
-      border: none;
-      transition: background 0.2s;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.2s;
+      z-index: 10;
     }
 
     .close-modal-x:hover {
-      background: rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.25);
+      transform: scale(1.05);
     }
 
     .later-text {
       display: block;
-      margin-top: 15px;
-      color: #9CA3AF;
+      margin-top: 18px;
+      color: var(--text-muted);
       font-size: 0.85rem;
       cursor: pointer;
+      text-decoration: none;
+      transition: color 0.2s;
+      font-weight: 500;
+    }
+
+    .later-text:hover {
+      color: var(--primary);
       text-decoration: underline;
     }
   </style>
@@ -1680,27 +1765,34 @@
   </div>
 
   <!-- Screen: Login -->
-  <div id="screen-login" style="padding-top: 60px;">
+  <div id="screen-login">
     <div class="form-box">
-      <h2>✨Astrohark Login</h2>
-      <div id="step-phone">
-        <input id="inputPhone" type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="10" class="cosmic-input"
-          placeholder="10 Digit Mobile Number" value="" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
-        <button id="btnSendOtp" class="cosmic-btn">Get OTP</button>
+      <div class="login-logo">ASTROHARK</div>
+      <div class="login-subtitle">Sign in to continue</div>
 
+      <div id="step-phone">
+        <div class="phone-input-wrapper">
+          <select class="country-code-select">
+            <option value="+91">+91</option>
+          </select>
+          <input id="inputPhone" type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="10" class="cosmic-input"
+            placeholder="Phone number" value="" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+        </div>
+        <button id="btnSendOtp" class="cosmic-btn">Send OTP</button>
       </div>
+
       <div id="step-otp" class="hidden">
         <input id="inputOtp" type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="4" class="cosmic-input"
-          placeholder="Enter 4-digit OTP" value="" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
-        <button id="btnVerifyOtp" class="cosmic-btn">Verify</button>
+          placeholder="Enter OTP" value="" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+        <button id="btnVerifyOtp" class="cosmic-btn">Verify OTP</button>
       </div>
-      <div style="margin-top: 20px; font-size: 0.9rem;">
-        <a href="astro-register.html" style="color: #F59E0B; text-decoration: none; border-bottom: 1px dashed #F59E0B;">
-          <i class="fas fa-user-plus"></i> New Astrologer Register
+
+      <div style="margin-top: 24px; font-size: 0.85rem;">
+        <a href="astro-register.html" style="color: var(--primary); text-decoration: none; font-weight: 600;">
+          New Astrologer Register
         </a>
       </div>
     </div>
-
   </div>
 
 
@@ -3473,7 +3565,7 @@
 
                 <!-- Headline -->
                 <h1 class="astrotalk-hero-title">
-                  India's most accurate<br>
+                  India's most Trusted<br>
                   <span class="hero-brand-highlight">astrology platform</span><span class="hero-brand-dot">.</span>
                 </h1>
 
@@ -11083,7 +11175,8 @@
       <button class="close-modal-x" onclick="closeAppDownloadModal()"><i class="fas fa-times"></i></button>
       <div class="download-card-banner">
         <i class="fas fa-mobile-alt big-icon"></i>
-        <div style="font-size: 1.2rem; font-weight: 600;">Full Experience</div>
+        <div class="banner-title">Full Experience</div>
+        <div class="banner-subtitle">Unlock the complete Astrohark journey</div>
       </div>
       <div class="download-card-content">
         <h3>Install Astrohark</h3>
@@ -11098,6 +11191,9 @@
 
   <script>
     function showAppDownloadModal() {
+      // Only show on mobile devices
+      if (window.innerWidth >= 1024) return;
+
       // Show if not dismissed in the last 24 hours
       const lastDismissed = localStorage.getItem('appDownloadDismissed');
       const now = Date.now();
@@ -11111,9 +11207,9 @@
       localStorage.setItem('appDownloadDismissed', Date.now());
     }
 
-    // Show modal on page load after a short delay
+    // Show modal on page load after 3 seconds on mobile only
     $(document).ready(function () {
-      setTimeout(showAppDownloadModal, 2000);
+      setTimeout(showAppDownloadModal, 3000);
     });
 
     window.showSuccessModal = function(title, message) {
